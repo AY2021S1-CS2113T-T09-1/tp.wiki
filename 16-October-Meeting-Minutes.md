@@ -12,7 +12,7 @@ Sean has made the changes such that the is no longer a task list but there is a 
 
 Big Sam, Shreyas and Small Sam agreed.
 
-Small Sam to implement in the code by 15 October 2020. [Here is the issue](https://github.com/AY2021S1-CS2113T-T09-1/tp/issues/51)
+Small Sam to implement in the code by 16 October 2020. [Here is the issue](https://github.com/AY2021S1-CS2113T-T09-1/tp/issues/51)
 
 **Can we do the manipulations to the user input within the commands and not inside the parser?** (point raised by: Sean)
 
@@ -28,7 +28,7 @@ for (int i = 1; i < inputs.length; i++) {
 }
 ```
 
-Shreyas / Small Sam to implement by 15 October 2020. [Here is the issue](https://github.com/AY2021S1-CS2113T-T09-1/tp/issues/52)
+Shreyas / Small Sam to implement by 16 October 2020. [Here is the issue](https://github.com/AY2021S1-CS2113T-T09-1/tp/issues/52)
 
 ## Features to do over the weekend
 By Week 10
