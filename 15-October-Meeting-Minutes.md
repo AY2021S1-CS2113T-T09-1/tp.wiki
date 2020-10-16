@@ -28,6 +28,8 @@ for (int i = 1; i < inputs.length; i++) {
 }
 ```
 
+Shreyas / Small Sam to implement by 15 October 2020. [Here is the issue](https://github.com/AY2021S1-CS2113T-T09-1/tp/issues/52)
+
 ## Features to do over the weekend
 By Week 10
 
